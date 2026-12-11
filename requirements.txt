@@ -13,4 +13,4 @@ requests==2.34.2
 # Nmap XML -> dict. Parsed with entity expansion disabled
 # (xmltodict.parse(..., disable_entities=True)) on top of expat's own
 # entity-amplification limits.
-xmltodict==1.0.6
+xmltodict==1.1.0
